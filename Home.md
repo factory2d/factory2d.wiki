@@ -4,6 +4,6 @@ Welcome to the factory2d wiki!
 
 **Core**
 * [Object](Object)
-** [FactoryObject](FactoryObject) 
+* * [FactoryObject](FactoryObject) 
 * [Window](Window)
 
