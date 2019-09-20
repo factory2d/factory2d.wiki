@@ -4,6 +4,8 @@ class in Factory2DCore
 Base class for all objects Factory2D can reference.
 
 ## Properties
+name
+enabled 
 
 ## Inherited Members
 ### Private Properties
@@ -19,7 +21,7 @@ unsigned int __uuid;
 std::string name;
 ```
 ``` C++
-bool enabled = true;
+bool enabled;
 ```
 
 ### Private Methods
