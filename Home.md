@@ -3,11 +3,11 @@ Welcome to the factory2d wiki!
 **Installation**
 
 **Core**
-1. [Object](Object)
-   1. [FactoryObject](FactoryObject)
-      1. [SceneObject](SceneObject) 
-      2. [CameraObject](CameraObject) 
-      3. [SpriteObject](SpriteObject)
+* [Object](Object)
+  * [FactoryObject](FactoryObject)
+    * [SceneObject](SceneObject) 
+    * [CameraObject](CameraObject) 
+    * [SpriteObject](SpriteObject)
 * [Math](Math)
 * [Transform](Transform)
 * [Renderer](Renderer)
