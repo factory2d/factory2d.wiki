@@ -1,6 +1,7 @@
 class in Factory2DCore
 
 ## Description
+Base class for all objects Factory2D can reference.
 
 ## Properties
 
