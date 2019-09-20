@@ -5,9 +5,9 @@ Welcome to the factory2d wiki!
 **Core**
 * [Object](Object)
   * [FactoryObject](FactoryObject)
-    * [SceneObject](SceneObject) 
-    * [CameraObject](CameraObject) 
+    * [SceneObject](SceneObject)
     * [SpriteObject](SpriteObject)
+    * [CameraObject](CameraObject)
 * [Math](Math)
 * [Transform](Transform)
 * [Renderer](Renderer)
