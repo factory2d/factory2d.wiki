@@ -8,6 +8,7 @@ Welcome to the factory2d wiki!
 * * * [SceneObject](SceneObject) 
 * * * [CameraObject](CameraObject) 
 * * * [SpriteObject](SpriteObject)
+* [Math](Math)
 * [Transform](Transform)
 * [Renderer](Renderer)
 * [SceneManager](SceneManager)
