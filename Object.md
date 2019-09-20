@@ -7,9 +7,12 @@ class in Factory2DCore
 
 ## Inherited Members
 ### Private Properties
-'''C++
-bool __destroy = false;
-'''
+``` C++
+bool	__destroy;		
+```
+``` C++
+unsigned int __uuid;		
+```
 unsigned int __uuid = 0;
 
 ### Public Properties
