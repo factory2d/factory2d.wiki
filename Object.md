@@ -12,14 +12,24 @@ bool __destroy;
 ``` C++
 unsigned int __uuid;		
 ```
-unsigned int __uuid = 0;
 
 ### Public Properties
+``` C++
+std::string name;
+```
+``` C++
+bool enabled = true;
+```
 
 ### Private Methods
 
 ### Public Methods
+``` C++
+unsigned int GetUUID();
+```
 
 ### Static Methods
-
+``` C++
+static bool Destroy() {};
+```
 
