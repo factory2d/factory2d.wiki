@@ -1,20 +1,30 @@
 Welcome to the factory2d wiki!
 
-**Installation**
+## Installation
 
-**Core**
+## Core
+### Objects
 * [Object](Object)
   * [FactoryObject](FactoryObject)
     * [SceneObject](SceneObject)
     * [SpriteObject](SpriteObject)
     * [CameraObject](CameraObject)
-* [Math](Math)
+
+### Assets
+* [AssetManager](AssetManager)
+* [Asset](Asset)
+  * [Picture](Picture)
+
+### Renderer
 * [Transform](Transform)
 * [Renderer](Renderer)
 * [SceneManager](SceneManager)
 * [Game](Game)
 * [Window](Window)
 
-**Tools**
+### MISC
+* [Math](Math)
 
-**Samples**
+## Editor
+
+## Samples
