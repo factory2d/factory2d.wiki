@@ -4,6 +4,6 @@ class in Factory2DCore
 Manage the asset files.
 
 ## Static Methods
-* [LoadAsset](AssetManager.LoadAsset())
+* [Load](AssetManager.Load())
 * [PushAsset](AssetManager.PushAsset())
 * [PullAsset](AssetManager.PullAsset())
