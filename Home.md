@@ -14,19 +14,17 @@ Welcome to the factory2d wiki!
     * [AxisObject](AxisObject)
     * [ButtonObject](ButtonObject)
   * [TriggerObject](TriggerObject)
-
-### Input
-* [InputManager](InputManager)
-
-### Assets
-* [AssetManager](AssetManager)
 * [Asset](Asset)
   * [Picture](Picture)
+
+### Core
+* [SceneManager](SceneManager)
+* [InputManager](InputManager)
+* [AssetManager](AssetManager)
 
 ### Renderer
 * [Transform](Transform)
 * [Renderer](Renderer)
-* [SceneManager](SceneManager)
 * [Game](Game)
 * [Window](Window)
 
