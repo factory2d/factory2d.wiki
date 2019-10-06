@@ -15,6 +15,9 @@ Welcome to the factory2d wiki!
     * [ButtonObject](ButtonObject)
   * [TriggerObject](TriggerObject)
 
+### Input
+* [InputManager](InputManager)
+
 ### Assets
 * [AssetManager](AssetManager)
 * [Asset](Asset)
@@ -26,8 +29,6 @@ Welcome to the factory2d wiki!
 * [SceneManager](SceneManager)
 * [Game](Game)
 * [Window](Window)
-
-### Input
 
 ### MISC
 * [Math](Math)
