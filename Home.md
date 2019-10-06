@@ -9,6 +9,11 @@ Welcome to the factory2d wiki!
     * [SceneObject](SceneObject)
     * [SpriteObject](SpriteObject)
     * [CameraObject](CameraObject)
+  * [ControllerObject](ControllerObject)
+  * [ActionObject](ActionObject)
+    * [AxisObject](AxisObject)
+    * [ButtonObject](ButtonObject)
+  * [TriggerObject](TriggerObject)
 
 ### Assets
 * [AssetManager](AssetManager)
@@ -21,6 +26,8 @@ Welcome to the factory2d wiki!
 * [SceneManager](SceneManager)
 * [Game](Game)
 * [Window](Window)
+
+### Input
 
 ### MISC
 * [Math](Math)
