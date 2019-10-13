@@ -9,4 +9,4 @@ Manage the time and frame rate from your game
 ## Static Methods
 * [FPS](TimeManager.FPS)
 * [Delta](TimeManager.Delta)
-* [Unscaled](TimeManager.Unscaled)
+* [Unscaled](TimeManager.UnscaledDelta)
