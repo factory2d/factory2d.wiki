@@ -17,16 +17,17 @@ Welcome to the factory2d wiki!
 * [Asset](Asset)
   * [Picture](Picture)
 
-### Core
+### Managers
+* [TimeManager](TimeManager)
 * [SceneManager](SceneManager)
 * [InputManager](InputManager)
 * [AssetManager](AssetManager)
+* [WindowManager](WindowManager)
 
 ### Renderer
 * [Transform](Transform)
 * [Renderer](Renderer)
 * [Game](Game)
-* [Window](Window)
 
 ### MISC
 * [Math](Math)
