@@ -1,4 +1,4 @@
-public std::string name
+public std::string **name**;
 
 ## Description
 
