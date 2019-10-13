@@ -1,4 +1,4 @@
-public template<typename T> static T * Load( std::string path )
+public template<typename T> static T * **Load(std::string path)**;
 
 ## Description
 Use to load different types of assets.
