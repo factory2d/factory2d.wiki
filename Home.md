@@ -42,13 +42,8 @@ Welcome to the factory2D wiki!
     * [AxisObject](AxisObject)
     * [ButtonObject](ButtonObject)
   * [TriggerObject](TriggerObject)
-* [AssetObject](AssetObject)
+* [Asset](Asset)
   * [PictureObject](PictureObject)
-* [ControllerObject](ControllerObject)
-* [ActionObject](ActionObject)
-  * [AxisObject](AxisObject)
-  * [ButtonObject](ButtonObject)
-* [TriggerObject](TriggerObject)
 
 ### MISC
 * [Debug](Debug)
