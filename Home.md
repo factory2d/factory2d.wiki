@@ -5,8 +5,8 @@ Welcome to the factory2D wiki!
 ## Framework
 ### Asset
 * [AssetManager](AssetManager)
-* [AssetObject](AssetObject)
-  * [PictureObject](PictureObject)
+* [Asset](Asset)
+  * [PictureAsset](PictureAsset)
 
 ### Input
 * [InputManager](InputManager)
