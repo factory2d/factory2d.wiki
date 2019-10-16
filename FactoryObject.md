@@ -8,8 +8,6 @@ class in Factory2DCore : [Object](Object)
 ## Public Methods
 * [Draw](FactoryObject.Draw())
 * [Update](FactoryObject.Update())
-* [Serialize](FactoryObject.Serialize())
-* [Deserialize](FactoryObject.Deserialize())
 
 ## Inherited Members
 ### Properties
@@ -18,6 +16,5 @@ class in Factory2DCore : [Object](Object)
 
 ### Public Methods
 * [GetUUID](Object.GetUUID())
-
-### Static Methods
-* [Destroy](Object.Destroy())
+* [Serialize](Object.Serialize())
+* [Deserialize](Object.Deserialize())
