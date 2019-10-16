@@ -9,3 +9,5 @@ Base class for all objects Factory2D can reference.
 
 ## Public Methods
 * [GetUUID](Object.GetUUID())
+* [Serialize](Object.Serialize())
+* [Deserialize](Object.Deserialize())
