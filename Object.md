@@ -9,6 +9,3 @@ Base class for all objects Factory2D can reference.
 
 ## Public Methods
 * [GetUUID](Object.GetUUID())
-
-## Static Methods
-* [Destroy](Object.Destroy())
