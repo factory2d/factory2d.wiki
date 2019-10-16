@@ -5,8 +5,8 @@ Welcome to the factory2D wiki!
 ## Framework
 ### Asset
 * [AssetManager](AssetManager)
-* [Asset](Asset)
-  * [Picture](Picture)
+* [AssetObject](AssetObject)
+  * [PictureObject](PictureObject)
 
 ### Input
 * [InputManager](InputManager)
@@ -42,6 +42,13 @@ Welcome to the factory2D wiki!
     * [AxisObject](AxisObject)
     * [ButtonObject](ButtonObject)
   * [TriggerObject](TriggerObject)
+* [AssetObject](AssetObject)
+  * [PictureObject](PictureObject)
+* [ControllerObject](ControllerObject)
+* [ActionObject](ActionObject)
+  * [AxisObject](AxisObject)
+  * [ButtonObject](ButtonObject)
+* [TriggerObject](TriggerObject)
 
 ### MISC
 * [Debug](Debug)
