@@ -53,9 +53,10 @@ Welcome to the factory2D wiki!
 * [Game](Game)
 
 ## Samples
-1. [Hello F2D](Hello_F2D)
-2. [Getting an Image on the Screen](Getting_an_Image_on_the_Screen)
-3. [Key Presses](Key_Presses)
-4. [The Viewport](The_Viewport)
+1. [Introduction](Introduction)
+2. [Hello F2D](Hello_F2D)
+3. [Getting an Image on the Screen](Getting_an_Image_on_the_Screen)
+4. [Key Presses](Key_Presses)
+5. [The Viewport](The_Viewport)
 
 ## Editor
