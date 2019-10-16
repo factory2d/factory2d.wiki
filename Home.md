@@ -1,8 +1,36 @@
-Welcome to the factory2d wiki!
+Welcome to the factory2D wiki!
 
 ## Installation
 
-## Core
+## Framework
+### Asset
+* [AssetManager](AssetManager)
+* [Asset](Asset)
+  * [Picture](Picture)
+
+### Input
+* [InputManager](InputManager)
+* [ControllerObject](ControllerObject)
+* [ActionObject](ActionObject)
+  * [AxisObject](AxisObject)
+  * [ButtonObject](ButtonObject)
+* [TriggerObject](TriggerObject)
+
+### Material
+
+### Scene
+* [SceneManager](SceneManager)
+* [SceneObject](SceneObject)
+
+### Tag
+* [TagManager](TagManager)
+
+### Time
+* [TimeManager](TimeManager)
+
+### Window
+* [WindowManager](WindowManager)
+
 ### Objects
 * [Object](Object)
   * [FactoryObject](FactoryObject)
@@ -14,24 +42,18 @@ Welcome to the factory2d wiki!
     * [AxisObject](AxisObject)
     * [ButtonObject](ButtonObject)
   * [TriggerObject](TriggerObject)
-* [Asset](Asset)
-  * [Picture](Picture)
 
-### Managers
-* [TimeManager](TimeManager)
-* [SceneManager](SceneManager)
-* [InputManager](InputManager)
-* [AssetManager](AssetManager)
-* [WindowManager](WindowManager)
-
-### Renderer
+### MISC
+* [Debug](Debug)
+* [Math](Math)
 * [Transform](Transform)
 * [Renderer](Renderer)
 * [Game](Game)
 
-### MISC
-* [Math](Math)
+## Samples
+1. [Hello F2D](Hello_F2D)
+2. [Getting an Image on the Screen](Getting_an_Image_on_the_Screen)
+3. [Key Presses](Key_Presses)
+4. [The Viewport](The_Viewport)
 
 ## Editor
-
-## Samples
