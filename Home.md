@@ -6,7 +6,10 @@ Welcome to the factory2D wiki!
 ### Asset
 * [AssetManager](AssetManager)
 * [Asset](Asset)
+  * [FontAsset](FontAsset)
   * [PictureAsset](PictureAsset)
+  * [SoundAsset](SoundAsset)
+  * [VideoAsset](VideoAsset)
 
 ### Input
 * [InputManager](InputManager)
@@ -17,10 +20,16 @@ Welcome to the factory2D wiki!
 * [TriggerObject](TriggerObject)
 
 ### Material
+* [Material](Material)
 
 ### Scene
 * [SceneManager](SceneManager)
-* [SceneObject](SceneObject)
+* [Scene](Scene)
+
+### Behaviour
+* [Behaviour](Behaviour)
+  * [CameraBehaviour](CameraBehaviour)
+  * [SpriteBehaviour](SpriteBehaviour)
 
 ### Tag
 * [TagManager](TagManager)
@@ -34,16 +43,21 @@ Welcome to the factory2D wiki!
 ### Objects
 * [Object](Object)
   * [FactoryObject](FactoryObject)
-    * [SceneObject](SceneObject)
-    * [SpriteObject](SpriteObject)
-    * [CameraObject](CameraObject)
-  * [ControllerObject](ControllerObject)
-  * [ActionObject](ActionObject)
-    * [AxisObject](AxisObject)
-    * [ButtonObject](ButtonObject)
-  * [TriggerObject](TriggerObject)
+    * [Scene](Scene)
+  * [Behaviour](Behaviour)
+    * [CameraBehaviour](CameraBehaviour)
+    * [SpriteBehaviour](SpriteBehaviour)
+  * [Controller](Controller)
+  * [Action](Action)
+    * [AxisAction](AxisAction)
+    * [ButtonAction](ButtonAction)
+  * [Trigger](Trigger)
 * [Asset](Asset)
-  * [PictureObject](PictureObject)
+  * [FontAsset](FontAsset)
+  * [PictureAsset](PictureAsset)
+  * [SoundAsset](SoundAsset)
+  * [VideoAsset](VideoAsset)
+
 
 ### MISC
 * [Debug](Debug)
