@@ -13,11 +13,11 @@ Welcome to the factory2D wiki!
 
 ### Input
 * [InputManager](InputManager)
-* [ControllerObject](ControllerObject)
-* [ActionObject](ActionObject)
-  * [AxisObject](AxisObject)
-  * [ButtonObject](ButtonObject)
-* [TriggerObject](TriggerObject)
+* [Controller](Controller)
+* [Action](Action)
+  * [AxisAction](AxisAction)
+  * [ButtonAction](ButtonAction)
+* [Trigger](Trigger)
 
 ### Material
 * [Material](Material)
