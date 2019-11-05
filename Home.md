@@ -30,6 +30,7 @@ Welcome to the factory2D wiki!
 * [Behaviour](Behaviour)
   * [CameraBehaviour](CameraBehaviour)
   * [SpriteBehaviour](SpriteBehaviour)
+  * [TweenBehaviour](TweenBehaviour)
 
 ### Tag
 * [TagManager](TagManager)
@@ -47,6 +48,7 @@ Welcome to the factory2D wiki!
   * [Behaviour](Behaviour)
     * [CameraBehaviour](CameraBehaviour)
     * [SpriteBehaviour](SpriteBehaviour)
+    * [TweenBehaviour](TweenBehaviour)
   * [Controller](Controller)
   * [Action](Action)
     * [AxisAction](AxisAction)
