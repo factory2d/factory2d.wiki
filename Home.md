@@ -7,7 +7,7 @@ Welcome to the factory2D wiki!
 * [AssetManager](AssetManager)
 * [Asset](Asset)
   * [FontAsset](FontAsset)
-  * [PictureAsset](PictureAsset)
+  * [SpriteAsset](PictureAsset)
   * [SoundAsset](SoundAsset)
   * [VideoAsset](VideoAsset)
 
@@ -56,7 +56,7 @@ Welcome to the factory2D wiki!
   * [Trigger](Trigger)
 * [Asset](Asset)
   * [FontAsset](FontAsset)
-  * [PictureAsset](PictureAsset)
+  * [SpriteAsset](PictureAsset)
   * [SoundAsset](SoundAsset)
   * [VideoAsset](VideoAsset)
 
